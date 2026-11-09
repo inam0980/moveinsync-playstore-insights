@@ -29,3 +29,9 @@ snapshot_at,app_id,app_name,kind,score,ratings,reviews,installs,version,updated,
 2026-11-02T09:41:37+00:00,field.moveinsync.ets,MoveInSync - Field app,moveinsync,4.0833335,24,8,7035,1.0.93,"Oct 13, 2026",5,0,1,0,18
 2026-11-02T09:41:37+00:00,com.routematic.employee,Routematic (Employee),competitor,4.331315,35140,7191,1264714,7.0.6,"Sep 9, 2026",2724,820,2087,5957,23548
 2026-11-02T09:41:37+00:00,xdk.intel.cordova.template.eTMSBuddy,eTMS Buddy (Delta),competitor,1.6990291,6188,2632,566491,3.1.4,"Sep 4, 2026",4785,210,180,290,720
+2026-11-09T09:58:11+00:00,com.moveinsync.ets,MoveInSync (Employee),moveinsync,4.643093,116005,23799,3267840,12.21.0,"Nov 9, 2026",7405,859,1159,6877,99700
+2026-11-09T09:58:11+00:00,com.moveinsync.driver.lite,MoveInSync Partner - Lite (Driver),moveinsync,4.28,717,112,148316,Varies with device,,78,28,28,57,522
+2026-11-09T09:58:12+00:00,com.moveinsync.driver.dco,MoveInSync - Driver Partner,moveinsync,3.7666667,60,9,23915,Varies with device,,15,1,3,5,36
+2026-11-09T09:58:12+00:00,field.moveinsync.ets,MoveInSync - Field app,moveinsync,4.0833335,24,8,7156,1.0.93,"Oct 13, 2026",5,0,1,0,18
+2026-11-09T09:58:12+00:00,com.routematic.employee,Routematic (Employee),competitor,4.3356323,35215,7197,1270005,7.0.9,"Nov 4, 2026",2711,778,2104,5999,23617
+2026-11-09T09:58:12+00:00,xdk.intel.cordova.template.eTMSBuddy,eTMS Buddy (Delta),competitor,1.7020934,6192,2635,568487,3.1.4,"Sep 4, 2026",4775,219,179,298,717
